@@ -8,3 +8,4 @@ Welcome to the AVRUDE wiki!
 - [Building AVRDUDE for macOS](Building-AVRDUDE-for-macOS)
 - [Building AVRDUDE for Windows using Cygwin](Building-AVRDUDE-for-Windows-using-Cygwin)
 - [Building AVRDUDE for Windows using MSYS2](Building-AVRDUDE-for-Windows-using-MSYS2)
+- [Building AVRDUDE for FreeBSD](Building-AVRDUDE-for-FreeBSD)
