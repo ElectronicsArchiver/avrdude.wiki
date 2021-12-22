@@ -24,3 +24,11 @@ If you want to enable `LINUXGPIO` or `LINUXSPI` support, add the CMake options `
 ```console
 cmake -DCMAKE_BUILD_TYPE=Release -DHAVE_LINUXGPIO=ON -DHAVE_LINUXSPI=ON -B build_linux
 ```
+
+## Installation
+
+To install a local build on your system, run the following commands:
+
+```console
+sudo cmake --build build_linux --target install
+```
