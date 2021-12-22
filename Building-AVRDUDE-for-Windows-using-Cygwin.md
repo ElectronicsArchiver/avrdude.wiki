@@ -1,6 +1,6 @@
 If you prefer to use [Cygwin](https://www.cygwin.com/) as your development environment, you may build AVRDUDE directly in Cygwin.
 
-## Cygwin Prerequisites
+## Prerequisites
 
 To build AVRDUDE in Cygwin, you need the following packages installed:
 
@@ -16,7 +16,7 @@ To build AVRDUDE in Cygwin, you need the following packages installed:
 - libhidapi-devel
 - libftdi1-devel
 
-### Cygwin Build Instructions
+## Build Instructions
 
 To build AVRDUDE for Cygwin, run the following commands:
 
