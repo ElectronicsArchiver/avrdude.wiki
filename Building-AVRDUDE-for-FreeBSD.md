@@ -16,7 +16,7 @@ To build AVRDUDE for FreeBSD, run the following commands:
 git clone https://github.com/avrdudes/avrdude
 cd avrdude/src
 cmake -DCMAKE_C_FLAGS=-I/usr/local/include -DCMAKE_EXE_LINKER_FLAGS=-L/usr/local/lib -DCMAKE_BUILD_TYPE=Release -B build_freebsd
-cmake --build build_macos
+cmake --build build_freebsd
 ```
 
 ## Installation
