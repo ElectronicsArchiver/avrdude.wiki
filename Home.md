@@ -4,6 +4,7 @@ Welcome to the AVRUDE wiki!
 
 ### For Developers
 
+- [General Build Instructions](CMake-Instructions)
 - [Building AVRDUDE for Linux](Building-AVRDUDE-for-Linux)
 - [Building AVRDUDE for macOS](Building-AVRDUDE-for-macOS)
 - [Building AVRDUDE for Windows using Cygwin](Building-AVRDUDE-for-Windows-using-Cygwin)
