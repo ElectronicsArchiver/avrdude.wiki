@@ -1,7 +1,5 @@
 Welcome to the AVRUDE wiki!
 
-> Note: The build instructions in this wiki require CMake project files, which are not yet available. Stay tuned...
-
 ### For Developers
 
 - [General Build Instructions](CMake-Instructions)
