@@ -1,5 +1,3 @@
-# libusb Backgrounder
-
 As AVRDUDE was originally written for Unix-like operating systems, the USB support is based on **libusb**. libusb is a library that provides access to generic USB devices, such as USB-based AVR programmers.
 
 The libusb API has two major revisions: There is the old version **libusb-0.1**, and there is the current version **libusb-1.0**. AVRDUDE uses both the libusb-0.1 and the libusb-1.0 API.
