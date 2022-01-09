@@ -1,5 +1,9 @@
 Welcome to the AVRUDE wiki!
 
+### Getting help
+
+- [Troubleshooting USB devices in Windows](Troubleshooting-USB-devices-in-Windows)
+
 ### For Developers
 
 - [General Build Instructions](CMake-Instructions)
