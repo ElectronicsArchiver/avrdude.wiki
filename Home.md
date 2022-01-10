@@ -2,7 +2,12 @@ Welcome to the AVRUDE wiki!
 
 ### Getting Help
 
+- Having problems? [Browse the existing issues](https://github.com/avrdudes/avrdude/issues) or [Submit a new issue](https://github.com/avrdudes/avrdude/issues/new).
+
+### Windows Specific Help
+
 - [Troubleshooting USB devices in Windows](Troubleshooting-USB-devices-in-Windows)
+- [Creating AVRDUDE crash dumps on Windows](Creating-AVRDUDE-crash-dumps-on-Windows)
 
 ### For Developers
 
