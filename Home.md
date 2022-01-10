@@ -6,6 +6,7 @@ Welcome to the AVRUDE wiki!
 
 ### Windows Specific Help
 
+- [Determining the COM port of your AVR device](Determining-the-COM-port-of-your-AVR-device)
 - [Troubleshooting USB devices in Windows](Troubleshooting-USB-devices-in-Windows)
 - [Creating AVRDUDE crash dumps on Windows](Creating-AVRDUDE-crash-dumps-on-Windows)
 
