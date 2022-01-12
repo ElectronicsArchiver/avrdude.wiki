@@ -12,6 +12,7 @@ Welcome to the AVRUDE wiki!
 
 ### For Developers
 
+- [Getting Nightly Builds for AVRDUDE](Getting-Nightly-Builds-for-AVRDUDE)
 - [General Build Instructions](CMake-Instructions)
 - [Building AVRDUDE for Linux](Building-AVRDUDE-for-Linux)
 - [Building AVRDUDE for macOS](Building-AVRDUDE-for-macOS)
