@@ -7,8 +7,7 @@ The following things are needed to build AVRDUDE on MacOS:
   they can be installed e.g. from Mac Ports using
 
 ```console
-port install cmake flex bison \
-  hidapi libftdi1 libusb libelf
+port install cmake hidapi libftdi1 libusb libelf
 ```
 
 ## Build Instructions
