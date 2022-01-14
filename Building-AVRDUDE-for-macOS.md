@@ -3,11 +3,11 @@
 The following things are needed to build AVRDUDE on MacOS:
 
 * A C compiler; either full XCode, or the XCode Command Line tools
-* git, cmake, hidapi, libftdi1, libusb, libelf;
+* cmake, hidapi, libftdi1, libusb, libelf;
   they can be installed e.g. from Mac Ports using
 
 ```console
-port install git cmake flex bison \
+port install cmake flex bison \
   hidapi libftdi1 libusb libelf
 ```
 
