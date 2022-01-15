@@ -51,13 +51,13 @@
 <!----------------------------------------------------------------------------->
 
 
-[Windows Troubleshooting]: Troubleshooting-USB-devices-in-Windows
-[Windows Crash Dumps]: Creating-AVRDUDE-crash-dumps-on-Windows
-[Windows COM Port]: Determining-the-COM-port-of-your-AVR-device
+[Windows Troubleshooting]: USB%20Devices
+[Windows Crash Dumps]: Crash%20Dumps
+[Windows COM Port]: COM%20Ports
 
-[Nightly Builds]: Getting-Nightly-Builds-for-AVRDUDE
-[General Instructions]: General-Build-Instructions
-[Story of LibUSB on Windows]: The-story-on-libusb-for-Windows
+[Nightly Builds]: Nightly
+[General Instructions]: Instructions
+[Story of LibUSB on Windows]: LibUSB
 
 [FreeBSD]: FreeBSD
 [MacOS]: MacOS
