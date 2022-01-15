@@ -59,13 +59,13 @@
 [General Instructions]: General-Build-Instructions
 [Story of LibUSB on Windows]: The-story-on-libusb-for-Windows
 
-[FreeBSD]: Building-AVRDUDE-for-FreeBSD
-[MacOS]: Building-AVRDUDE-for-macOS
-[Linux]: Building-AVRDUDE-for-Linux
+[FreeBSD]: Building/FreeBSD
+[MacOS]: Building/MacOS
+[Linux]: Building/Linux
 
-[Windows + Cygwin]: Building-AVRDUDE-for-Windows-using-Cygwin
-[Windows + MSYS2]: Building-AVRDUDE-for-Windows-using-MSYS2
-[Windows + VS]: Building-AVRDUDE-for-Windows-using-Visual-Studio
+[Windows + Cygwin]: Building/Windows/Cygwin
+[Windows + MSYS2]: Building/Windows/MSYS2
+[Windows + VS]: Building/Windows/VisualStudio
 
 [Browse Existing Issues]: https://github.com/avrdudes/avrdude/issues
 [Open A New Issue]: https://github.com/avrdudes/avrdude/issues/new
